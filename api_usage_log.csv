@@ -1,0 +1,2 @@
+Timestamp,Model,PromptTokens,ResponseTokens,Cost(USD)
+30:03.2,gpt-4o-mini,13.25,50.5,0.03229

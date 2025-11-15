@@ -1,0 +1,6 @@
+pandas~=2.3.3
+yfinance
+matplotlib~=3.10.7
+
+openai~=2.7.1
+seaborn~=0.13.2
